@@ -1,8 +1,6 @@
 {
-  "active_ids": [
-    "2QEvO4HAjV8"
-  ],
-  "active_since": "2026-12-08T18:21:40.838743+00:00",
+  "active_ids": [],
+  "active_since": null,
   "catalog_count": 343,
   "done_ids": [
     "-2IdZK0AGPU",
@@ -21,6 +19,7 @@
     "2H8Xizcv3HA",
     "2KAH7STNnkg",
     "2P5NJO4W94k",
+    "2QEvO4HAjV8",
     "2afPxqBy8fk",
     "2ej3Yje4Q1Y",
     "2fzOwJ-uEkI",
@@ -348,6 +347,6 @@
     "zfdfd6uyJ28",
     "zgmWX-yfIuc"
   ],
-  "feed_count": 76,
-  "updated_at": "2026-12-09T11:17:53.314504+00:00"
+  "feed_count": 75,
+  "updated_at": "2026-12-10T02:59:01.636544+00:00"
 }
